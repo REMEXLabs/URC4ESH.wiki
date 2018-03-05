@@ -1,0 +1,11 @@
+' Installation Guideline
+We recommend to use the Eclipse Smart Home/OpenHAB development Environment and than to Import the URC4ESH components.
+* [Use the Installation Guidelines for  Eclipse Smart Home/OpenHAB](https://docs.openhab.org/developers/development/ide.html)  to Setup your IDE
+* add this repository as an additional repository
+* checkout the urc4eshMaster
+* Import the urc4esh module and ist Sub modules in your Eclipse IDE and Group them in a new worinset
+* Setup the run cnfiguration:
+** go to the menue run/runconfigurations and 
+** select openhab-runtime  
+** go to Plug-Ins and select the URC4ESH components
+
